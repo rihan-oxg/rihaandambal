@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Rihaan Dambal | Dark Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#0f0f0f;
+    color:#eaeaea;
+}
+
+/* Navbar */
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 40px;
+    background:#141414;
+}
+
+header h1{
+    color:#00ffd5;
+}
+
+nav a{
+    color:#ccc;
+    text-decoration:none;
+    margin-left:20px;
+}
+
+nav a:hover{
+    color:#00ffd5;
+}
+
+/* Hero */
+.hero{
+    text-align:center;
+    padding:80px 20px;
+}
+
+.hero span{
+    color:#00ffd5;
+}
+
+/* Sections */
+.section{
+    max-width:900px;
+    margin:auto;
+    padding:60px 40px;
+}
+
+.section h2{
+    color:#00ffd5;
+    margin-bottom:20px;
+}
+
+/* Skills */
+.skills span{
+    display:inline-block;
+    background:#1f1f1f;
+    padding:10px 15px;
+    margin:8px;
+    border-radius:5px;
+}
+
+/* Projects */
+.projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:#1a1a1a;
+    padding:30px;
+    text-align:center;
+    border-radius:8px;
+    transition:0.3s;
+}
+
+.card:hover{
+    background:#222;
+    transform:translateY(-5px);
+}
+
+/* Media */
+.media-box{
+    background:#1a1a1a;
+    padding:25px;
+    border-radius:8px;
+    margin-bottom:25px;
+}
+
+.media-box h3{
+    color:#00ffd5;
+    margin-bottom:10px;
+}
+
+audio, video{
+    width:100%;
+}
+
+/* Resources */
+.resources{
+    list-style:none;
+}
+
+.resources li{
+    margin:10px 0;
+}
+
+.resources a{
+    color:#ccc;
+    text-decoration:none;
+}
+
+.resources a:hover{
+    color:#00ffd5;
+}
+
+/* Contact */
+form{
+    display:flex;
+    flex-direction:column;
+}
+
+form input, form textarea{
+    margin:10px 0;
+    padding:12px;
+    background:#1a1a1a;
+    border:none;
+    color:#fff;
+}
+
+form button{
+    margin-top:10px;
+    padding:12px;
+    background:#00ffd5;
+    border:none;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+form button:hover{
+    background:#00c9aa;
+}
+
+/* Footer */
+footer{
+    text-align:center;
+    padding:20px;
+    background:#141414;
+    color:#888;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Rihaan</h1>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#media">Media</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Hello, I’m <span>Rihaan Dambal</span></h2>
+    <p>Beginner Web Developer • Dark Aesthetic</p>
+</section>
+
+<section id="about" class="section">
+    <h2>About Me</h2>
+    <p>
+        I’m Rihaan Dambal, a beginner web developer learning HTML and CSS.
+        I enjoy creating clean, dark-themed websites and improving my skills daily.
+    </p>
+</section>
+
+<section id="skills" class="section">
+    <h2>Skills</h2>
+    <div class="skills">
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>Forms</span>
+        <span>Layouts</span>
+        <span>Dark UI</span>
+    </div>
+</section>
+
+<section id="projects" class="section">
+    <h2>Projects</h2>
+    <div class="projects">
+        <div class="card">Personal Website</div>
+        <div class="card">Portfolio Page</div>
+        <div class="card">Form Design</div>
+    </div>
+</section>
+
+<section id="media" class="section">
+    <h2>Media & Learning</h2>
+
+    <div class="media-box">
+        <h3>🎧 Favorite Audio</h3>
+        <audio controls>
+            <source src="audio.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+
+    <div class="media-box">
+        <h3>🎥 Favorite Video</h3>
+        <video controls>
+            <source src="video.mp4" type="video/mp4">
+        </video>
+    </div>
+
+    <div class="media-box">
+        <h3>📚 Learning Resources</h3>
+        <ul class="resources">
+            <li><a href="https://www.w3schools.com/html/" target="_blank">HTML – W3Schools</a></li>
+            <li><a href="https://www.w3schools.com/css/" target="_blank">CSS – W3Schools</a></li>
+            <li><a href="https://developer.mozilla.
